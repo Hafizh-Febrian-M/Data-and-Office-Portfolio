@@ -54,6 +54,7 @@ The methodology for this project was structured into several key stages to ensur
 - Jupyter Notebook
 - Visual Studio Code
 - Power BI
+- PowerPoint
 
 
 ## Dataset
